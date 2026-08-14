@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Square Jumper</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="gameWrap">
+    <canvas id="game" width="480" height="800"></canvas>
+
+    <aside id="controls" aria-label="Game controls">
+      <strong>Controls</strong><br />
+      W = Jump / hold for higher jump<br />
+      A = Strafe left<br />
+      D = Strafe right
+    </aside>
+
+    <section id="message" aria-live="polite">
+      <h1 id="messageTitle">Game Over</h1>
+      <p id="messageText"></p>
+      <button id="restartButton" type="button">Restart</button>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
